@@ -1,3 +1,50 @@
+
+# SauceDemo Automation Testing
+
+## Project Overview
+Automation testing project using Playwright
+and TypeScript.
+
+## Tools Used
+- Playwright
+- TypeScript
+- Node.js
+- VS Code
+- Git
+- GitHub
+
+## Testing Areas
+- Login testing
+- Product testing
+- Shopping cart testing
+- Checkout testing
+- API testing
+
+## Execution Command
+
+npx playwright test
+
+## API Test Execution
+
+npx playwright test tests/api/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # SauceDemo Playwright Automation Framework
 
 ## Project Overview
