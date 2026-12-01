@@ -1,25 +1,28 @@
+
 import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
-
   testDir: './tests',
 
   fullyParallel: true,
 
-  reporter: 'html',
+  reporter: [
+    ['list'],
+    ['html', { open: 'never' }]
+  ],
 
   use: {
     baseURL: 'https://www.saucedemo.com/',
-    headless: false,
+    headless: true,
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
+    video: 'retain-on-failure'
   },
 
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
-    },
-  ],
-
+      use: { ...devices['Desktop Chrome'] }
+    }
+  ]
 });
